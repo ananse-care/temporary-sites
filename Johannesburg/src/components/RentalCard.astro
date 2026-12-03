@@ -1,0 +1,53 @@
+---
+interface Props {
+  id?: string;
+  type: 'studio' | 'print' | 'photo' | 'showroom' | 'manufacturing' | 'machines';
+  image?: string;
+  alt?: string;
+  category: string;
+  title: string;
+  summary: string;
+  price: string;
+  priceNote?: string;
+  service: string;
+  cta: string;
+}
+const {
+  id,
+  type,
+  image,
+  alt = '',
+  category,
+  title,
+  summary,
+  price,
+  priceNote,
+  service,
+  cta,
+} = Astro.props;
+const hasDetails = Astro.slots.has('default');
+---
+
+<article class="rental" id={id} data-type={type}>
+  {image ? <img src={image} alt={alt} loading="lazy" /> : <slot name="media" />}
+  <div class="body">
+    <span class="cat">{category}</span>
+    <h3>{title}</h3>
+    <p>{summary}</p>
+    {hasDetails && (
+      <details class="more">
+        <summary>Full details</summary>
+        <div class="more-body">
+          <slot />
+        </div>
+      </details>
+    )}
+    <div class="price">
+      {price}
+      {priceNote && <small>{priceNote}</small>}
+    </div>
+    <a class="btn btn-block" href="#contact" data-service={service}>
+      {cta}
+    </a>
+  </div>
+</article>

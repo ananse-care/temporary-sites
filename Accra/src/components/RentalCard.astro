@@ -1,0 +1,48 @@
+---
+interface Props {
+  type: 'photo' | 'video' | 'studio' | 'venue';
+  image?: string;
+  alt?: string;
+  category: string;
+  title: string;
+  summary: string;
+  price: string;
+  priceNote?: string;
+  service: string;
+  cta: string;
+}
+const {
+  type,
+  image,
+  alt = '',
+  category,
+  title,
+  summary,
+  price,
+  priceNote,
+  service,
+  cta,
+} = Astro.props;
+---
+
+<article class="rental" data-type={type}>
+  {image ? <img src={image} alt={alt} loading="lazy" /> : <slot name="media" />}
+  <div class="body">
+    <span class="cat">{category}</span>
+    <h3>{title}</h3>
+    <p>{summary}</p>
+    <details class="more">
+      <summary>Full details</summary>
+      <div class="more-body">
+        <slot />
+      </div>
+    </details>
+    <div class="price">
+      {price}
+      {priceNote && <small>{priceNote}</small>}
+    </div>
+    <a class="btn btn-block" href="#contact" data-service={service}>
+      {cta}
+    </a>
+  </div>
+</article>

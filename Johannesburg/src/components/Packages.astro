@@ -1,0 +1,422 @@
+---
+import RentalCard from './RentalCard.astro';
+---
+
+<section class="section" id="packages">
+  <div class="container">
+    <div class="rentals-head reveal">
+      <div>
+        <h2>Packages</h2>
+        <p>
+          Thirteen ways to work with us: studio and podcast rentals, branding and printing,
+          photography packages, showroom access, small-run manufacturing and machine rentals. Open
+          any card for the full details. All pricing on request.
+        </p>
+      </div>
+      <a class="text-link" href="#gallery-section">
+        View Full Gallery{' '}
+        <svg
+          width="14"
+          height="14"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+        >
+          <path d="M5 12h14M13 6l6 6-6 6" />
+        </svg>
+      </a>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Service category">
+      <button
+        class="tab"
+        type="button"
+        role="tab"
+        aria-selected="true"
+        aria-controls="catalogue"
+        data-filter="all"
+      >
+        All Services (<span data-count="all">13</span>)
+      </button>
+      <button
+        class="tab"
+        type="button"
+        role="tab"
+        aria-selected="false"
+        aria-controls="catalogue"
+        tabindex="-1"
+        data-filter="studio"
+      >
+        Studio Rental (<span data-count="studio">4</span>)
+      </button>
+      <button
+        class="tab"
+        type="button"
+        role="tab"
+        aria-selected="false"
+        aria-controls="catalogue"
+        tabindex="-1"
+        data-filter="print"
+      >
+        Branding &amp; Printing (<span data-count="print">2</span>)
+      </button>
+      <button
+        class="tab"
+        type="button"
+        role="tab"
+        aria-selected="false"
+        aria-controls="catalogue"
+        tabindex="-1"
+        data-filter="photo"
+      >
+        Photography (<span data-count="photo">4</span>)
+      </button>
+      <button
+        class="tab"
+        type="button"
+        role="tab"
+        aria-selected="false"
+        aria-controls="catalogue"
+        tabindex="-1"
+        data-filter="showroom"
+      >
+        Showroom (<span data-count="showroom">1</span>)
+      </button>
+      <button
+        class="tab"
+        type="button"
+        role="tab"
+        aria-selected="false"
+        aria-controls="catalogue"
+        tabindex="-1"
+        data-filter="manufacturing"
+      >
+        Small Runs (<span data-count="manufacturing">1</span>)
+      </button>
+      <button
+        class="tab"
+        type="button"
+        role="tab"
+        aria-selected="false"
+        aria-controls="catalogue"
+        tabindex="-1"
+        data-filter="machines"
+      >
+        Machine Rentals (<span data-count="machines">1</span>)
+      </button>
+    </div>
+    <p class="sr-only" aria-live="polite" id="catalogue-status">
+      Showing 13 services
+    </p>
+    <div class="rental-grid" id="catalogue" role="tabpanel" aria-label="Services">
+      <RentalCard
+        id="studio-space"
+        type="studio"
+        image="/images/studio-update-1.jpg"
+        alt={'Photography studio with professional lighting'}
+        category={'Studio Rental'}
+        title={'Photography Studio (Space Only)'}
+        summary={
+          'Professional studio for campaigns, editorials, portraits and freelance shoots, with lighting, backdrops and essential equipment included.'
+        }
+        price={'Pricing on request'}
+        service={'Photography Studio (Space Only)'}
+        cta={'Book Studio'}
+      >
+        <p>
+          A professional, flexible environment for fashion brands, designers, photographers and
+          content creators producing high quality visual content. Suitable for campaigns, editorial
+          shoots, lookbooks, portraits, product photography and other creative projects.
+        </p>
+        <ul>
+          <li>Professional lighting and studio equipment</li>
+          <li>Lighting stands and plain backdrops</li>
+          <li>Flexible studio space</li>
+          <li>Photographer available at additional cost</li>
+        </ul>
+        <dl class="kv">
+          <dt>Type</dt>
+          <dd>Studio rental</dd>
+          <dt>Location</dt>
+          <dd>Ananse Studios Johannesburg</dd>
+        </dl>
+      </RentalCard>
+      <RentalCard
+        type="studio"
+        image="/images/board-room-2.jpg"
+        alt={'Meeting room at the Johannesburg hub'}
+        category={'Studio Rental'}
+        title={'Meeting Room'}
+        summary={
+          'A private room for up to 6 people with a presentation screen, scenic views and a professional setting.'
+        }
+        price={'Pricing on request'}
+        service={'Meeting Room'}
+        cta={'Book Room'}
+      >
+        <p>
+          For client meetings, team discussions, presentations, fittings and small collaborative
+          sessions.
+        </p>
+        <ul>
+          <li>Up to 6 people</li>
+          <li>Presentation screen</li>
+          <li>Scenic views</li>
+        </ul>
+      </RentalCard>
+      <RentalCard
+        type="studio"
+        category={'Studio Rental'}
+        title={'Podcast Studio – Audio'}
+        summary={
+          'A professional podcast recording setup with 4 host chairs and a full professional audio system, for up to 4 hosts.'
+        }
+        price={'Pricing on request'}
+        service={'Podcast Studio – Audio'}
+        cta={'Book Studio'}
+      >
+        <div slot="media" class="rental-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+            <rect x="9" y="3" width="6" height="11" rx="3" />
+            <path d="M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8" />
+          </svg>
+          <span>Audio Podcast</span>
+          <small>Photos coming soon</small>
+        </div>
+        <p>Suited to interviews, conversations and panel discussions.</p>
+        <ul>
+          <li>4 host chairs, up to 4 hosts</li>
+          <li>Full professional audio system</li>
+          <li>Client must supply a micro SD card for recording</li>
+        </ul>
+      </RentalCard>
+      <RentalCard
+        type="studio"
+        category={'Studio Rental'}
+        title={'Podcast Studio – Video'}
+        summary={
+          'Professional audio and video recording with 2 cameras, 4 host chairs, studio lighting and a full professional audio system.'
+        }
+        price={'Pricing on request'}
+        service={'Podcast Studio – Video'}
+        cta={'Book Studio'}
+      >
+        <div slot="media" class="rental-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+            <rect x="2" y="6" width="14" height="12" rx="2" />
+            <path d="m16 10 6-3v10l-6-3" />
+          </svg>
+          <span>Video Podcast</span>
+          <small>Photos coming soon</small>
+        </div>
+        <p>For podcasts, interviews, branded conversations and recorded content.</p>
+        <ul>
+          <li>2 cameras and studio lighting</li>
+          <li>4 host chairs, up to 4 hosts</li>
+          <li>Full professional audio system</li>
+          <li>Limited custom branding within the space</li>
+          <li>Client must supply a micro SD card for recording</li>
+        </ul>
+      </RentalCard>
+      <RentalCard
+        type="print"
+        image="/images/print-service-1.jpg"
+        alt={'DTG and DTF print room'}
+        category={'Branding & Printing'}
+        title={'DTG / DTF Print'}
+        summary={
+          'Custom DTG and DTF printing for branded apparel, fashion pieces and personalised designs across a variety of fabrics.'
+        }
+        price={'Pricing on request'}
+        service={'DTG / DTF Print'}
+        cta={'Enquire'}
+      >
+        <p>Suitable for T-shirts, custom designs and small production runs.</p>
+        <ul>
+          <li>Individual pieces and small runs</li>
+          <li>Custom graphics and designs</li>
+          <li>Designers developing collections</li>
+          <li>Brands and businesses producing customised apparel</li>
+        </ul>
+      </RentalCard>
+      <RentalCard
+        type="print"
+        image="/images/print-service-2.jpg"
+        alt={'Sublimation heat press'}
+        category={'Branding & Printing'}
+        title={'Sublimation Print'}
+        summary={
+          'Custom sublimation printing for garments and textiles, from bespoke pieces to bulk orders.'
+        }
+        price={'Pricing on request'}
+        service={'Sublimation Print'}
+        cta={'Enquire'}
+      >
+        <p>For bespoke pieces and bulk orders, branded apparel and textile projects.</p>
+      </RentalCard>
+      <RentalCard
+        type="photo"
+        image="/images/photo-package-1.jpg"
+        alt={'Individual photo shoot in progress'}
+        category={'Photography'}
+        title={'Individual Shoot – Basic'}
+        summary={'Up to 3 outfits and 3 professionally edited images.'}
+        price={'Pricing on request'}
+        service={'Individual Shoot – Basic'}
+        cta={'Book Shoot'}
+      >
+        <p>For personal branding, portfolios, social media or creative projects.</p>
+        <ul>
+          <li>Up to 3 outfits</li>
+          <li>3 professionally edited images</li>
+          <li>Additional edited images, props and background changes at extra cost</li>
+        </ul>
+      </RentalCard>
+      <RentalCard
+        type="photo"
+        image="/images/photo-package-2.jpg"
+        alt={'Wide view of the photography studio'}
+        category={'Photography'}
+        title={'Individual Shoot – Extended'}
+        summary={
+          'Up to 5 outfits and 10 professionally edited images, for a greater variety of looks in a single shoot.'
+        }
+        price={'Pricing on request'}
+        service={'Individual Shoot – Extended'}
+        cta={'Book Shoot'}
+      >
+        <p>
+          For portfolios, personal branding, fashion content and creative projects that need more
+          variety.
+        </p>
+        <ul>
+          <li>Up to 5 outfits</li>
+          <li>10 professionally edited images</li>
+        </ul>
+      </RentalCard>
+      <RentalCard
+        type="photo"
+        image="/images/photo-package-3.jpg"
+        alt={'Group on set in the studio'}
+        category={'Photography'}
+        title={'Group Shoot'}
+        summary={'Up to 7 people and 5 professionally edited images in a professional studio.'}
+        price={'Pricing on request'}
+        service={'Group Shoot'}
+        cta={'Book Shoot'}
+      >
+        <p>For creative teams, collectives, brands, friends and collaborative projects.</p>
+        <ul>
+          <li>Up to 7 people</li>
+          <li>5 professionally edited images</li>
+        </ul>
+      </RentalCard>
+      <RentalCard
+        type="photo"
+        image="/images/photo-package-4.jpg"
+        alt={'Studio set for a corporate shoot'}
+        category={'Photography'}
+        title={'Corporate Package'}
+        summary={'Raw unedited images plus up to 15 professionally edited final images.'}
+        price={'Pricing on request'}
+        service={'Corporate Package'}
+        cta={'Book Shoot'}
+      >
+        <p>
+          For brands, businesses and creative organisations needing imagery for marketing, press,
+          digital and internal use.
+        </p>
+        <ul>
+          <li>Raw unedited images</li>
+          <li>Up to 15 professionally edited final images</li>
+        </ul>
+      </RentalCard>
+      <RentalCard
+        type="showroom"
+        image="/images/showroom-and-retail-2.jpg"
+        alt={'Curated fashion showroom'}
+        category={'Showroom'}
+        title={'Fashion Showroom'}
+        summary={
+          'A curated showroom featuring pieces from designers across Africa, for browsing, fittings, sourcing and presentations.'
+        }
+        price={'Pricing on request'}
+        service={'Fashion Showroom'}
+        cta={'Book Appointment'}
+      >
+        <p>
+          A professional environment for browsing and sourcing, for designers, stylists, buyers,
+          clients and industry professionals.
+        </p>
+        <ul>
+          <li>Private fittings and client appointments</li>
+          <li>Editorial pulls and styling</li>
+          <li>Buyer meetings and collection presentations</li>
+        </ul>
+      </RentalCard>
+      <RentalCard
+        id="small-runs"
+        type="manufacturing"
+        image="/images/machinery-4.jpg"
+        alt={'Production on industrial machines'}
+        category={'Small Runs Contract Manufacturing'}
+        title={'Small-Batch Manufacturing'}
+        summary={
+          'End-to-end small-batch fashion manufacturing, from sampling to finished production. Minimum 20 pieces per style.'
+        }
+        price={'Pricing on request'}
+        priceNote={'Minimum 20 pieces per style'}
+        service={'Small-Batch Manufacturing'}
+        cta={'Enquire'}
+      >
+        <p>
+          For capsule collections, limited releases, pre-orders, early-stage and emerging brands
+          testing demand, and designers moving from sampling into production.
+        </p>
+        <ul>
+          <li>Sample making: prototypes before the full run</li>
+          <li>
+            Stitching and construction, including embroidery, appliqu&eacute; and full cut-and-sew
+          </li>
+          <li>Labels and tags: woven labels, hang tags and care labels</li>
+          <li>Technical pattern making for production-ready garments</li>
+          <li>Locally produced premium blank garments, ready for custom printing or branding</li>
+          <li>Fabric sourcing</li>
+          <li>End-to-end in-house manufacturing</li>
+          <li>Samples available in as little as 2 weeks</li>
+          <li>Each piece checked by hand before it leaves the studio</li>
+          <li>Transparent pricing with no hidden markups</li>
+        </ul>
+      </RentalCard>
+      <RentalCard
+        type="machines"
+        image="/images/machine-rental-1.jpg"
+        alt={'Machine workroom'}
+        category={'Machine Rentals'}
+        title={'Industrial Machine Access'}
+        summary={
+          'Access to industrial machines for sampling and production. Enquire to confirm availability.'
+        }
+        price={'Pricing on request'}
+        service={'Industrial Machine Access'}
+        cta={'Check Availability'}
+      />
+    </div>
+    <div class="extra-services reveal">
+      <h3>Additional Photography Services</h3>
+      <p>Full-day services. Contact us for details and availability.</p>
+      <ul>
+        <li>Editorial / Modeling / Advertorial &ndash; Full Day</li>
+        <li>Retouching / Editing &ndash; Full Day</li>
+        <li>Events Photography &ndash; Full Day</li>
+        <li>Product Photography (Including E-commerce) &ndash; Full Day</li>
+        <li>Fashion Photography (Including E-commerce) &ndash; Full Day</li>
+        <li>Food Photography / Lifestyle &ndash; Full Day</li>
+        <li>Interior / Real Estate Photography &ndash; Full Day</li>
+      </ul>
+      <a class="btn btn-sm" href="#contact" data-service="Additional Photography Services">
+        Enquire About These Services
+      </a>
+    </div>
+  </div>
+</section>

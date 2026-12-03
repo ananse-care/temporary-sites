@@ -1,0 +1,725 @@
+---
+import RentalCard from './RentalCard.astro';
+---
+
+<section class="section" id="packages">
+  <div class="container">
+    <div class="rentals-head reveal">
+      <div>
+        <h2>Packages</h2>
+        <p>
+          Twelve ways to work with us: photography, videography, studio and podcast rentals, a
+          meeting room and a wedding package. Open any card for the full details, inclusions and
+          terms.
+        </p>
+      </div>
+      <a class="text-link" href="#gallery-section">
+        View Full Gallery{' '}
+        <svg
+          width="14"
+          height="14"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+        >
+          <path d="M5 12h14M13 6l6 6-6 6" />
+        </svg>
+      </a>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Service category">
+      <button
+        class="tab"
+        type="button"
+        role="tab"
+        aria-selected="true"
+        aria-controls="catalogue"
+        data-filter="all"
+      >
+        All Services (<span data-count="all">12</span>)
+      </button>
+      <button
+        class="tab"
+        type="button"
+        role="tab"
+        aria-selected="false"
+        aria-controls="catalogue"
+        tabindex="-1"
+        data-filter="photo"
+      >
+        Photography (<span data-count="photo">4</span>)
+      </button>
+      <button
+        class="tab"
+        type="button"
+        role="tab"
+        aria-selected="false"
+        aria-controls="catalogue"
+        tabindex="-1"
+        data-filter="video"
+      >
+        Videography (<span data-count="video">2</span>)
+      </button>
+      <button
+        class="tab"
+        type="button"
+        role="tab"
+        aria-selected="false"
+        aria-controls="catalogue"
+        tabindex="-1"
+        data-filter="studio"
+      >
+        Studio &amp; Podcast (<span data-count="studio">4</span>)
+      </button>
+      <button
+        class="tab"
+        type="button"
+        role="tab"
+        aria-selected="false"
+        aria-controls="catalogue"
+        tabindex="-1"
+        data-filter="venue"
+      >
+        Meetings &amp; Packages (<span data-count="venue">2</span>)
+      </button>
+    </div>
+    <p class="sr-only" aria-live="polite" id="catalogue-status">
+      Showing 12 services
+    </p>
+    <div class="rental-grid" id="catalogue" role="tabpanel" aria-label="Services">
+      <RentalCard
+        type="photo"
+        image="/images/studio-sign.jpg"
+        alt={'Studio set beneath the Ananse Studios Accra sign'}
+        category={'Photography'}
+        title={'Photography Session Packages'}
+        summary={
+          'Choose from 1-hour, 4-hour, or full-day studio photography sessions, with professional lighting, backdrops, photographer, and retouched images included.'
+        }
+        price={'Request quote'}
+        service={'Photography Session Packages'}
+        cta={'Request a Quote'}
+      >
+        <p>
+          Our Photography Session Packages are designed for individuals, brands, and creatives who
+          need high-quality imagery in a professional studio environment. Whether you need a simple
+          portrait session, a multi-look brand shoot, or a full-day campaign production, each
+          package gives you access to a fully equipped studio, professional lighting, backdrops, and
+          an experienced photographer.
+        </p>
+        <p>
+          The Standard Session includes up to 1 hour in the studio and 10 retouched images, making
+          it ideal for portraits, headshots, personal branding, or simple creative projects.
+        </p>
+        <p>
+          The Extended Session is designed for shoots requiring more time, more looks, or added
+          complexity. You&rsquo;ll have up to 4 hours in the studio, access to all backdrops and
+          props, and receive 15 retouched images.
+        </p>
+        <p>
+          Full Day sessions are also available; duration and image count are confirmed with your
+          quote.
+        </p>
+        <p>
+          Need more time? Extra hours can be added to any photography session at a flat rate,
+          subject to studio availability. Extra time must be confirmed before the end of your
+          current booking to avoid disrupting any following sessions.
+        </p>
+        <h4>You&rsquo;ll have access to</h4>
+        <ul>
+          <li>Fully equipped studio with professional lighting, stands, and backdrop options</li>
+          <li>Experienced photographer throughout your selected session</li>
+          <li>Props and full backdrop access for Extended and Full Day sessions</li>
+          <li>Optional extra hours, subject to availability</li>
+        </ul>
+        <h4>Packages</h4>
+        <dl class="kv">
+          <dt>Standard Session</dt>
+          <dd>Up to 1 hour + 10 retouched images</dd>
+          <dt>Extended Session</dt>
+          <dd>Up to 4 hours + 15 retouched images</dd>
+          <dt>Headshot / Personal Branding</dt>
+          <dd>Up to 4 hours + 15 retouched images</dd>
+          <dt>Birthday shoot / Personal portrait</dt>
+          <dd>Up to 4 hours + 15 retouched images</dd>
+          <dt>Maternity / Baby Shoot</dt>
+          <dd>Up to 4 hours + 15 retouched images</dd>
+          <dt>Family / Corporate shoot</dt>
+          <dd>Up to 2 hours + 15 edited images</dd>
+        </dl>
+        <h4>Key details</h4>
+        <dl class="kv">
+          <dt>Type</dt>
+          <dd>Photography session packages</dd>
+          <dt>Location</dt>
+          <dd>Ananse Studios Accra &ndash; A&amp;C Corner, Otele Avenue, JRJW+WP3, Accra, Ghana</dd>
+          <dt>Usage</dt>
+          <dd>Personal or commercial (usage fee applies for commercial)</dd>
+        </dl>
+      </RentalCard>
+
+      <RentalCard
+        type="photo"
+        image="/images/Copy of Generated Image August 19, 2026 - 11_21AM_jpg_Cropped_3.jpg"
+        alt={'Studio set, Bag Product Shot'}
+        category={'Photography'}
+        title={'Product Photography – E-commerce'}
+        summary={
+          'Clean, seamless-background product photography for online stores and digital catalogues. Studio setup, lighting, editing, and up to 10 SKUs included.'
+        }
+        price={'GHC 1,500'}
+        priceNote={'flat rate, up to 10 SKUs | extra SKU: GHC 150/item'}
+        service={'Product Photography - E-commerce'}
+        cta={'Book Session'}
+      >
+        <p>
+          Our E-commerce Product Photography service is designed for brands that need clean,
+          consistent product imagery for online stores, marketplaces, and digital catalogues. Shot
+          on a seamless background using professional studio lighting, each image is carefully
+          captured, edited, and prepared for online use.
+        </p>
+        <p>
+          Ideal for fashion brands, accessories, beauty products, and consumer goods, this service
+          helps create a professional and consistent visual presentation across your sales channels.
+        </p>
+        <h4>You&rsquo;ll have access to</h4>
+        <ul>
+          <li>Professional studio lighting and seamless background setup</li>
+          <li>Product photography for up to 10 SKUs per session</li>
+          <li>Professional image editing, colour correction, and basic retouching</li>
+          <li>Images optimised for e-commerce and digital catalogue use</li>
+        </ul>
+        <h4>Key details</h4>
+        <dl class="kv">
+          <dt>Type</dt>
+          <dd>Product photography</dd>
+          <dt>Includes</dt>
+          <dd>Studio setup, lighting, photography, editing</dd>
+          <dt>Capacity</dt>
+          <dd>Up to 10 SKUs (additional SKU fee applies: GHC 150/item)</dd>
+          <dt>Location</dt>
+          <dd>Ananse Studios Accra &ndash; A&amp;C Corner, Otele Avenue, JRJW+WP3, Accra, Ghana</dd>
+          <dt>Usage</dt>
+          <dd>Commercial use included</dd>
+        </dl>
+        <h4>Volume packages &ndash; enquire for pricing</h4>
+        <p class="note">Separate from the flat-rate session above, which covers up to 10 SKUs.</p>
+        <dl class="kv">
+          <dt>Starter</dt>
+          <dd>5 to 25 items &ndash; 4 images per product</dd>
+          <dt>Growth</dt>
+          <dd>26 to 50 items &ndash; 4 images per product</dd>
+          <dt>Scale</dt>
+          <dd>51 to 100 items &ndash; 4 images per product</dd>
+        </dl>
+        <h4>Also available on enquiry</h4>
+        <ul>
+          <li>Product Photography &ndash; Catalogue</li>
+          <li>Product Photography &ndash; Food &amp; Beverage</li>
+        </ul>
+      </RentalCard>
+
+      <RentalCard
+        type="photo"
+        image="/images/event-photography-selected.jpg"
+        alt={'Guests networking at an event inside the studio'}
+        category={'Photography'}
+        title={'Event Photography – Corporate Half Day'}
+        summary={
+          'Professional event photography coverage for conferences, launches, networking events, and brand activations for up to 4 hours.'
+        }
+        price={'GHC 625 / hr'}
+        priceNote={'4-hr coverage: GHC 2,500'}
+        service={'Event Photography - Corporate Half Day'}
+        cta={'Book Coverage'}
+      >
+        <p>
+          Our Corporate Half Day Photography package is designed for conferences, product launches,
+          networking events, workshops, and brand activations requiring professional event coverage
+          over a four-hour period. Images are professionally edited and delivered ready for
+          marketing, press, internal communications, and promotional use.
+        </p>
+        <p>
+          Whether you're hosting a corporate event, industry gathering, or brand experience, our
+          photographer captures key moments, speakers, guests, and event highlights with a
+          professional and consistent visual approach.
+        </p>
+        <h4>You&rsquo;ll have access to</h4>
+        <ul>
+          <li>Dedicated event photographer for up to 4 hours</li>
+          <li>Professional event coverage throughout the session</li>
+          <li>Professionally edited final images</li>
+          <li>
+            Coverage suitable for conferences, launches, networking events, and brand activations
+          </li>
+        </ul>
+        <h4>Key details</h4>
+        <dl class="kv">
+          <dt>Type</dt>
+          <dd>Event photography</dd>
+          <dt>Duration</dt>
+          <dd>Up to 4 hours</dd>
+          <dt>Location</dt>
+          <dd>Client's venue, Accra and surrounding areas</dd>
+          <dt>Usage</dt>
+          <dd>Commercial use included</dd>
+        </dl>
+        <h4>Other event photography &ndash; enquire for pricing</h4>
+        <ul>
+          <li>Pre-wedding / Engagement</li>
+          <li>Wedding &amp; Traditional Ceremony</li>
+          <li>Religious Event</li>
+          <li>Birthday Party</li>
+        </ul>
+      </RentalCard>
+
+      <RentalCard
+        type="photo"
+        category={'Photography'}
+        title={'Outdoor Shoot – Lifestyle'}
+        summary={
+          'On-location lifestyle photography for up to 2 hours. Ideal for personal branding, editorial content, and campaign shoots.'
+        }
+        price={'GHC 1,000 / hr'}
+        priceNote={'2-hr shoot: GHC 2,000 | on-location surcharge applies'}
+        service={'Outdoor Shoot - Lifestyle'}
+        cta={'Book Shoot'}
+      >
+        <div slot="media" class="rental-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+            <circle cx="17" cy="6" r="2.5" />
+            <path d="M2 20l7-10 5 6 3-3 5 7z" />
+          </svg>
+          <span>On Location</span>
+        </div>
+        <p>
+          Our Lifestyle Photography package takes the shoot beyond the studio and into real-world
+          environments, creating imagery that feels natural, authentic, and engaging. Whether you're
+          building a personal brand, producing editorial content, or creating assets for a marketing
+          campaign, this session is designed to capture genuine moments in carefully selected
+          outdoor settings.
+        </p>
+        <h4>You&rsquo;ll have access to</h4>
+        <ul>
+          <li>Dedicated photographer for up to 2 hours on location</li>
+          <li>Creative direction tailored to lifestyle and outdoor photography</li>
+          <li>Professionally edited final images</li>
+          <li>Flexible location options across Accra and surrounding areas</li>
+        </ul>
+        <h4>Key details</h4>
+        <dl class="kv">
+          <dt>Type</dt>
+          <dd>On-location photography</dd>
+          <dt>Duration</dt>
+          <dd>Up to 2 hours</dd>
+          <dt>Location</dt>
+          <dd>
+            Client's preferred location, Accra and surrounding areas (on-location surcharge and
+            confirmed logistics apply)
+          </dd>
+          <dt>Usage</dt>
+          <dd>Personal or commercial (commercial usage fees may apply)</dd>
+        </dl>
+      </RentalCard>
+
+      <RentalCard
+        type="video"
+        image="/images/videography full.png"
+        alt={'Studio set, Camera setup'}
+        category={'Videography'}
+        title={'Videography – Full Day'}
+        summary={
+          'Full-day event videography coverage for up to 8 hours. Ideal for conferences, launches, exhibitions, and corporate events. Editing and post-production available separately.'
+        }
+        price={'GHC 750 / hr'}
+        priceNote={'8-hr shoot day: GHC 6,000 | editing quoted separately'}
+        service={'Videography - Full Day'}
+        cta={'Book Shoot Day'}
+      >
+        <p>
+          Our Full-Day Event Videography service is designed to capture the key moments, energy, and
+          highlights of your event through professional video coverage. Whether you're hosting a
+          conference, product launch, exhibition, corporate gathering, or special event, our
+          videographer will document the day with high-quality footage suitable for marketing,
+          social media, internal communications, and promotional use.
+        </p>
+        <p>
+          This package covers the shoot day only, giving you the flexibility to select
+          post-production services based on the final deliverables you require.
+        </p>
+        <h4>You&rsquo;ll have access to</h4>
+        <ul>
+          <li>Dedicated videographer for up to 8 hours of coverage</li>
+          <li>Professional video capture throughout your event</li>
+          <li>Coverage of key moments, speakers, guests, activations, and highlights</li>
+          <li>Flexible footage suitable for marketing, social media, and promotional content</li>
+          <li>Optional editing and post-production services available separately</li>
+        </ul>
+        <h4>Key details</h4>
+        <dl class="kv">
+          <dt>Type</dt>
+          <dd>Event videography</dd>
+          <dt>Duration</dt>
+          <dd>Up to 8 hours</dd>
+          <dt>Location</dt>
+          <dd>Client's event venue, Accra and surrounding areas</dd>
+          <dt>Post-production</dt>
+          <dd>Editing and post-production quoted separately</dd>
+          <dt>Usage</dt>
+          <dd>Commercial use included</dd>
+        </dl>
+      </RentalCard>
+
+      <RentalCard
+        type="video"
+        image="/images/shot form reels.png"
+        alt={'Studio set, Camera setup'}
+        category={'Videography'}
+        title={'Short-form Content (Reels / TikTok)'}
+        summary={
+          'Professional vertical video sessions for Reels, TikTok and social media, with professionally captured footage ready for editing and publishing.'
+        }
+        price={'GHC 1,500'}
+        priceNote={'flat rate per session'}
+        service={'Videography - Short-form Content (Reels / TikTok)'}
+        cta={'Book Session'}
+      >
+        <p>
+          Our Short-Form Content package is designed for brands, creators, entrepreneurs, and
+          businesses looking to produce engaging video content for social media. Optimised for
+          platforms such as Instagram Reels, TikTok, YouTube Shorts, and other vertical video
+          formats, this service helps you create professional content that is ready to publish and
+          share.
+        </p>
+        <p>
+          Whether you're promoting a product, showcasing a service, building your personal brand, or
+          creating regular social media content, this package provides professional video production
+          tailored to digital platforms.
+        </p>
+        <h4>You&rsquo;ll have access to</h4>
+        <ul>
+          <li>Dedicated videographer for the session</li>
+          <li>Professional short-form video production</li>
+          <li>Content optimised for Instagram Reels, TikTok, and other social platforms</li>
+          <li>Vertical video formats designed for mobile-first viewing</li>
+          <li>Professionally captured footage ready for editing and publishing</li>
+        </ul>
+        <h4>Key details</h4>
+        <dl class="kv">
+          <dt>Type</dt>
+          <dd>Short-form videography</dd>
+          <dt>Location</dt>
+          <dd>Studio or on-location, Accra</dd>
+          <dt>Usage</dt>
+          <dd>Personal or commercial</dd>
+          <dt>Suitable for</dt>
+          <dd>
+            Reels, TikTok, creator content, brand campaigns, product promotion, and social media
+            marketing
+          </dd>
+        </dl>
+      </RentalCard>
+
+      <RentalCard
+        type="studio"
+        image="/images/photography-studio-selected.jpg"
+        alt={'Reception with the illuminated Ananse Studios sign'}
+        category={'Studio Rental'}
+        title={'Photography Studio (Space Only) – Half Day'}
+        summary={
+          'Half-day studio rental (up to 5 hours) with lighting, softboxes, backdrops, and props included. Resident photographer available at additional cost.'
+        }
+        price={'GHC 350 / hr'}
+        priceNote={'5-hr half day: GHC 1,800 | extra hr: GHC 500'}
+        service={'Photography Studio (Space Only) - Half Day Slot'}
+        cta={'Book Space'}
+      >
+        <p>
+          Our Photography Studio is designed for photographers, fashion brands, designers, content
+          creators, and businesses looking for a professional shooting environment. The space is
+          available as a half-day rental (up to 5 hours) and comes fully equipped with lighting,
+          softboxes, backdrops, and props to support a wide range of creative productions.
+        </p>
+        <p>
+          Ideal for fashion campaigns, editorials, portrait sessions, product photography, and
+          branded content creation.
+        </p>
+        <h4>You&rsquo;ll have access to</h4>
+        <ul>
+          <li>Fully equipped studio for up to 5 hours</li>
+          <li>Professional lighting and softbox setup</li>
+          <li>Backdrops and studio props included</li>
+          <li>Flexible space suitable for photography and content creation</li>
+          <li>Optional resident photographer available at GHC 1,000/hour</li>
+        </ul>
+        <h4>Rates</h4>
+        <dl class="kv">
+          <dt>Hourly</dt>
+          <dd>GHC 350 / hr</dd>
+          <dt>5-hr half day</dt>
+          <dd>GHC 1,800</dd>
+          <dt>Extra hour</dt>
+          <dd>GHC 500</dd>
+          <dt>Resident photographer</dt>
+          <dd>GHC 1,000 / hr (optional)</dd>
+        </dl>
+        <h4>Key details</h4>
+        <dl class="kv">
+          <dt>Type</dt>
+          <dd>Studio rental</dd>
+          <dt>Duration</dt>
+          <dd>Half-day slot (up to 5 hours)</dd>
+          <dt>Location</dt>
+          <dd>Ananse Studios Accra &ndash; A&amp;C Corner, Otele Avenue, JRJW+WP3, Accra, Ghana</dd>
+          <dt>Suitable for</dt>
+          <dd>
+            Fashion campaigns, portraits, editorials, product photography, and creative shoots
+          </dd>
+        </dl>
+      </RentalCard>
+
+      <RentalCard
+        type="studio"
+        image="/images/podcast-studio-selected.jpg"
+        alt={'Podcast studio table with blue chairs'}
+        category={'Podcast Rental'}
+        title={'Podcast Studio Rental – Drop-In (1 hr)'}
+        summary={
+          'Podcast Studio – Audio. Professional studio with host chairs and full audio system for podcasts.'
+        }
+        price={'GHC 400 / hr'}
+        service={'Podcast Studio Rental - Drop-In (1 hr)'}
+        cta={'Book Studio'}
+      >
+        <dl class="kv">
+          <dt>Type</dt>
+          <dd>Podcast studio rental (audio)</dd>
+          <dt>Duration</dt>
+          <dd>Drop-in, 1 hour</dd>
+          <dt>Includes</dt>
+          <dd>Host chairs and full audio system</dd>
+          <dt>Location</dt>
+          <dd>Ananse Studios Accra &ndash; A&amp;C Corner, Otele Avenue, JRJW+WP3, Accra, Ghana</dd>
+        </dl>
+        <p class="note">Add video with the Video Recording Add-on below.</p>
+      </RentalCard>
+
+      <RentalCard
+        type="studio"
+        image="/images/Copy of IMG_3778.jpg"
+        alt={'Podcast studio set up for a recorded conversation'}
+        category={'Podcast Add-on'}
+        title={'Podcast Studio – Video Recording Add-on (1 camera)'}
+        summary={
+          'Add professional video recording to your podcast session with a dedicated camera setup. Ideal for interviews, branded content, and social media clips.'
+        }
+        price={'GHC 450 / hr'}
+        priceNote={'add-on to studio rental | extra camera angle: GHC 80/hr'}
+        service={'Podcast Studio - Video Recording Add-on (1 camera)'}
+        cta={'Add to Booking'}
+      >
+        <p>
+          Enhance your podcast recording with professional video capture. This add-on allows you to
+          record high-quality video alongside your podcast session, making it ideal for interviews,
+          branded content, YouTube episodes, social media clips, and promotional content.
+        </p>
+        <p>
+          Designed as an add-on to podcast studio rentals, the package includes a dedicated camera
+          setup to professionally capture your recording session.
+        </p>
+        <h4>You&rsquo;ll have access to</h4>
+        <ul>
+          <li>1 professional camera for video recording</li>
+          <li>Video capture alongside your podcast session</li>
+          <li>Suitable for interviews, conversations, and branded content</li>
+          <li>Professional studio environment with audio and video integration</li>
+          <li>Additional camera angles available on request</li>
+        </ul>
+        <h4>Key details</h4>
+        <dl class="kv">
+          <dt>Type</dt>
+          <dd>Podcast studio add-on</dd>
+          <dt>Includes</dt>
+          <dd>1 camera setup</dd>
+          <dt>Additional camera angle</dt>
+          <dd>GHC 80/hour</dd>
+          <dt>Location</dt>
+          <dd>Ananse Studios Accra &ndash; A&amp;C Corner, Otele Avenue, JRJW+WP3, Accra, Ghana</dd>
+          <dt>Usage</dt>
+          <dd>Personal or commercial</dd>
+        </dl>
+      </RentalCard>
+
+      <RentalCard
+        type="studio"
+        image="/images/Copy of IMG_3858.jpg"
+        alt={'Podcast studio prepared for a full production episode'}
+        category={'Podcast Production'}
+        title={'Podcast Full Production – Episode (1–2 hrs)'}
+        summary={
+          'Managed podcast recording with professional audio, video capture and a dedicated operator. Raw audio and video files delivered for post-production.'
+        }
+        price={'GHC 750 / hr'}
+        priceNote={'1–2 hr episode: GHC 1,500'}
+        service={'Podcast Full Production - Episode (1-2 hrs)'}
+        cta={'Book Episode'}
+      >
+        <p>
+          Our Full Production package provides a complete podcast recording solution, combining
+          professional audio capture, video recording, and production support in a single service.
+          Designed for creators, brands, businesses, and organisations, without the need to manage
+          technical setup or recording logistics yourself.
+        </p>
+        <p>
+          Whether you're producing a one-off interview, branded content, or an ongoing podcast
+          series, our team manages the recording process from start to finish and delivers the raw
+          files for post-production.
+        </p>
+        <h4>You&rsquo;ll have access to</h4>
+        <ul>
+          <li>Complete audio and video podcast production</li>
+          <li>4 professional microphones for multi-speaker recordings</li>
+          <li>1 camera setup for video capture</li>
+          <li>Dedicated operator to manage the recording session</li>
+          <li>Professional studio environment for interviews, discussions, and branded content</li>
+          <li>Raw file delivery for editing and post-production</li>
+        </ul>
+        <h4>Key details</h4>
+        <dl class="kv">
+          <dt>Type</dt>
+          <dd>Podcast production</dd>
+          <dt>Episode length</dt>
+          <dd>1&ndash;2 hours</dd>
+          <dt>Includes</dt>
+          <dd>4 microphones, 1 camera, dedicated operator</dd>
+          <dt>Deliverables</dt>
+          <dd>Raw audio and video files</dd>
+          <dt>Location</dt>
+          <dd>Ananse Studios Accra &ndash; A&amp;C Corner, Otele Avenue, JRJW+WP3, Accra, Ghana</dd>
+          <dt>Usage</dt>
+          <dd>Personal or commercial</dd>
+        </dl>
+      </RentalCard>
+
+      <RentalCard
+        type="venue"
+        image="/images/meeting-room.jpg"
+        alt={'Meeting room with table and teal chairs'}
+        category={'Venue'}
+        title={'Meeting Room Rental'}
+        summary={
+          'Professional meeting space for up to 6 people with presentation screen, projector, and high-speed internet included.'
+        }
+        price={'GHC 500 / hr'}
+        priceNote={'half day 4 hrs: GHC 1,800 | full day 8 hrs: GHC 3,200'}
+        service={'Meeting Room Rental'}
+        cta={'Book Room'}
+      >
+        <p>
+          Our Meeting Room provides a professional and comfortable environment for client meetings,
+          team discussions, presentations, interviews, and small workshops. Designed for
+          productivity and collaboration, the space accommodates up to 6 people and includes
+          presentation equipment and high-speed connectivity to support both in-person and virtual
+          meetings.
+        </p>
+        <p>
+          Ideal for businesses, entrepreneurs, consultants, creative teams, and training
+          facilitators looking for a private and professional meeting space.
+        </p>
+        <h4>You&rsquo;ll have access to</h4>
+        <ul>
+          <li>Seating for up to 6 people</li>
+          <li>Projector and presentation screen</li>
+          <li>High-speed internet connectivity</li>
+          <li>Professional meeting environment</li>
+          <li>Suitable setup for presentations, workshops, and team discussions</li>
+        </ul>
+        <h4>Rates</h4>
+        <dl class="kv">
+          <dt>Hourly</dt>
+          <dd>GHC 500 / hr</dd>
+          <dt>Half day (4 hrs)</dt>
+          <dd>GHC 1,800</dd>
+          <dt>Full day (8 hrs)</dt>
+          <dd>GHC 3,200</dd>
+        </dl>
+        <h4>Key details</h4>
+        <dl class="kv">
+          <dt>Type</dt>
+          <dd>Meeting room rental</dd>
+          <dt>Capacity</dt>
+          <dd>Up to 6 people</dd>
+          <dt>Includes</dt>
+          <dd>Projector, presentation screen, and high-speed internet</dd>
+          <dt>Location</dt>
+          <dd>Ananse Studios Accra &ndash; A&amp;C Corner, Otele Avenue, JRJW+WP3, Accra, Ghana</dd>
+          <dt>Suitable for</dt>
+          <dd>Meetings, presentations, interviews, workshops, and collaborative sessions</dd>
+        </dl>
+      </RentalCard>
+
+      <RentalCard
+        type="venue"
+        category={'Special Package'}
+        title={'Wedding Package'}
+        summary={
+          'Complete wedding coverage package including photography, videography, a second shooter, highlight video, and online gallery delivery.'
+        }
+        price={'GHC 9,500'}
+        priceNote={'all-inclusive package | 50% deposit to confirm'}
+        service={'Wedding Package'}
+        cta={'Enquire Now'}
+      >
+        <div slot="media" class="rental-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+            <circle cx="9" cy="14" r="5" />
+            <circle cx="15" cy="14" r="5" />
+            <path d="m10 4 2 3 2-3" />
+          </svg>
+          <span>Wedding Package</span>
+        </div>
+        <p>
+          Our Wedding Package combines photography and videography into one comprehensive solution,
+          providing full-day coverage of your celebration from start to finish. Designed for couples
+          who want every important moment professionally captured, the package includes a dedicated
+          photographer, videographer, second shooter, professionally edited images, a highlight
+          video, and online gallery delivery.
+        </p>
+        <p>
+          From preparations and ceremonies to receptions and key moments, this package ensures
+          complete documentation of your day through both photo and video.
+        </p>
+        <h4>You&rsquo;ll have access to</h4>
+        <ul>
+          <li>Full-day photography coverage (up to 8 hours)</li>
+          <li>Full-day videography coverage</li>
+          <li>Dedicated second shooter for additional coverage</li>
+          <li>50 professionally retouched images</li>
+          <li>Highlight video (3&ndash;5 minutes)</li>
+          <li>Online gallery delivery</li>
+          <li>Comprehensive coverage of key moments throughout the event</li>
+        </ul>
+        <h4>Key details</h4>
+        <dl class="kv">
+          <dt>Type</dt>
+          <dd>Wedding package</dd>
+          <dt>Duration</dt>
+          <dd>Up to 8 hours</dd>
+          <dt>Includes</dt>
+          <dd>
+            Photography, videography, second shooter, edited images, highlight video, and online
+            gallery
+          </dd>
+          <dt>Rate</dt>
+          <dd>GHC 9,500 (package price)</dd>
+          <dt>Usage</dt>
+          <dd>Personal use</dd>
+          <dt>Booking terms</dt>
+          <dd>50% deposit required to confirm booking. Balance payable on the event day.</dd>
+          <dt>Note</dt>
+          <dd>Package components cannot be booked separately at package pricing.</dd>
+        </dl>
+      </RentalCard>
+    </div>
+  </div>
+</section>
