@@ -1638,6 +1638,39 @@ h3 {
 .stat .big {
   font-size: 40px;
 }
+/* About: five services, centred rows that wrap 5 / 3+2 / 2+2+1 */
+.stats.stats-services {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px 20px;
+}
+.stats-services .stat {
+  flex: 0 0 calc((100% - 4 * 20px) / 5);
+  padding: 28px 16px;
+  background: #fff;
+  border-radius: 10px;
+}
+.stats-services .stat .label {
+  letter-spacing: 2px;
+}
+.stats-services .stat .big {
+  font-size: 22px;
+  margin-bottom: 4px;
+}
+@media (max-width: 960px) {
+  .stats-services .stat {
+    flex-basis: calc((100% - 2 * 20px) / 3);
+  }
+}
+@media (max-width: 767px) {
+  .stats.stats-services {
+    gap: 20px;
+  }
+  .stats-services .stat {
+    flex-basis: calc((100% - 20px) / 2);
+  }
+}
 .head-left {
   text-align: left;
   max-width: 520px;
