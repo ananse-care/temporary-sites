@@ -398,6 +398,12 @@ h3 {
   height: 100%;
   object-fit: cover;
 }
+#intro .split-img {
+  aspect-ratio: 4/5;
+}
+#intro .split-img img {
+  object-position: center 25%;
+}
 .address {
   display: inline-flex;
   gap: 8px;
