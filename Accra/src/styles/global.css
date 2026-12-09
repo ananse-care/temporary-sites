@@ -399,10 +399,10 @@ h3 {
   object-fit: cover;
 }
 #intro .split-img {
-  aspect-ratio: 4/5;
+  aspect-ratio: 1/1;
 }
 #intro .split-img img {
-  object-position: center 25%;
+  object-position: center top;
 }
 .address {
   display: inline-flex;
