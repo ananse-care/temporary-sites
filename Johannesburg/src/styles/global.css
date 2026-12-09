@@ -141,11 +141,12 @@ h3 {
 }
 .brand-logo {
   display: block;
-  width: 220px;
+  width: auto;
+  height: 52px;
   max-width: 100%;
-  height: auto;
 }
 .footer .brand-logo {
+  height: 96px;
   filter: invert(1);
 }
 .logo-word {
@@ -1945,7 +1946,7 @@ h3 {
     gap: 14px;
   }
   .brand-logo {
-    width: 180px;
+    height: 44px;
   }
   .hero-actions .btn {
     width: 100%;
