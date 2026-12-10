@@ -6,6 +6,8 @@ interface Props {
   category: string;
   title: string;
   summary: string;
+  /** Extra rule/action lines, shown under the summary. Optional: rule sentences in `summary` are picked up automatically. */
+  notes?: string[];
   price: string;
   priceNote?: string;
   service: string;
@@ -18,11 +20,27 @@ const {
   category,
   title,
   summary,
+  notes = [],
   price,
   priceNote,
   service,
   cta,
 } = Astro.props;
+
+/*
+ * Split the summary into descriptive text and rule/action statements
+ * (availability, minimums, extra hours, negotiation, add-on costs...).
+ * Each rule statement gets its own line below the description, so this keeps
+ * working whenever the summary text is edited.
+ */
+const RULE =
+  /^(?:extra|minimum|maximum|also available|available|we(?:'re| are)? (?:also )?available|editing|post-production|additional|deposit|terms|travel|transport|surcharge|add-ons?|excludes|excluding|not included|prices?|rates?|subject to|please note|note:)\b|negotia|available separately|subject to|on request|surcharge|deposit|minimum/i;
+const sentences = summary
+  .split(/(?<=[.!?])\s+|\s*\n\s*/)
+  .map((t) => t.trim())
+  .filter(Boolean);
+const description = sentences.filter((t) => !RULE.test(t)).join(' ');
+const rules = [...sentences.filter((t) => RULE.test(t)), ...notes];
 ---
 
 <article class="rental" data-type={type}>
@@ -30,7 +48,16 @@ const {
   <div class="body">
     <span class="cat">{category}</span>
     <h3>{title}</h3>
-    <p>{summary}</p>
+    {description && <p>{description}</p>}
+    {
+      rules.length > 0 && (
+        <ul class="rules">
+          {rules.map((r) => (
+            <li>{r}</li>
+          ))}
+        </ul>
+      )
+    }
     <details class="more">
       <summary>Full details</summary>
       <div class="more-body">

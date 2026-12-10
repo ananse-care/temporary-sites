@@ -1247,6 +1247,27 @@ h3 {
   color: var(--ink-soft);
   margin: 8px 0 16px;
 }
+/* Rule / action statements, each on its own line under the description */
+.rental .rules {
+  list-style: none;
+  margin: -6px 0 16px;
+  padding: 0;
+  display: grid;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink);
+}
+.rental .rules li {
+  position: relative;
+  padding-left: 14px;
+}
+.rental .rules li::before {
+  content: '\203A';
+  position: absolute;
+  left: 0;
+  color: var(--muted);
+}
 .rental .more {
   margin-top: auto;
 }
@@ -1256,6 +1277,14 @@ h3 {
   font-weight: 600;
   line-height: 1.2;
   margin-bottom: 14px;
+  /* room for the price plus a two-line note, so Full details / price / button line up across a row */
+  min-height: 64px;
+}
+@media (min-width: 768px) {
+  /* titles reserve two lines so descriptions start at the same height across a row */
+  .rental h3 {
+    min-height: calc(2 * 1.35em);
+  }
 }
 .rental .btn {
   font-size: 11px;
@@ -1658,6 +1687,10 @@ h3 {
   font-size: 22px;
   margin-bottom: 4px;
 }
+/* subtitles reserve two lines so descriptions line up across a row */
+.stats-services .stat .unit {
+  min-height: 3.2em;
+}
 @media (max-width: 960px) {
   .stats-services .stat {
     flex-basis: calc((100% - 2 * 20px) / 3);
@@ -1669,6 +1702,9 @@ h3 {
   }
   .stats-services .stat {
     flex-basis: calc((100% - 20px) / 2);
+  }
+  .stats-services .stat .big {
+    min-height: 2.2em;
   }
 }
 .head-left {
@@ -1999,4 +2035,22 @@ h3 {
   .hero-actions .btn {
     width: 100%;
   }
+}
+
+/* Rate card link under the services grid */
+.ratecard-cta {
+  margin-top: 44px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+}
+.ratecard-cta p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+.rental .more-body .kv + .note {
+  margin-top: 10px;
 }
