@@ -1227,7 +1227,7 @@ h3 {
   display: none;
 }
 .rental img {
-  aspect-ratio: 4/3;
+  aspect-ratio: 1/1;
   width: 100%;
   object-fit: cover;
 }
@@ -1855,7 +1855,7 @@ h3 {
   font-variant-numeric: tabular-nums;
 }
 .rental-ico {
-  aspect-ratio: 4/3;
+  aspect-ratio: 1/1;
   display: grid;
   place-content: center;
   justify-items: center;
