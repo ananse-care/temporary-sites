@@ -241,8 +241,6 @@ import RentalCard from './RentalCard.astro';
       </RentalCard>
       <RentalCard
         type="print"
-        image="/images/print-service-2.jpg"
-        alt={'Sublimation heat press'}
         category={'Branding & Printing'}
         title={'Sublimation Print'}
         summary={
@@ -252,7 +250,20 @@ import RentalCard from './RentalCard.astro';
         service={'Sublimation Print'}
         cta={'Enquire'}
       >
-        <p>For bespoke pieces and bulk orders, branded apparel and textile projects.</p>
+        <div slot="media" class="rental-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+            <path d="M8 3 3 5.5 1.5 10l3 1.5L6 10v11h12V10l1.5 1.5 3-1.5L21 5.5 16 3a4 4 0 0 1-8 0Z" />
+          </svg>
+          <span>Sublimation Print</span>
+          <small>Photos coming soon</small>
+        </div>
+        <p>For garments and textiles, from one-off bespoke pieces to larger orders.</p>
+        <ul>
+          <li>Bespoke pieces</li>
+          <li>Bulk orders</li>
+          <li>Branded apparel</li>
+          <li>Textile projects</li>
+        </ul>
       </RentalCard>
       <RentalCard
         type="photo"
@@ -274,7 +285,7 @@ import RentalCard from './RentalCard.astro';
       </RentalCard>
       <RentalCard
         type="photo"
-        image="/images/photo-package-2.jpg"
+        image="/images/photo-package-3.jpg"
         alt={'Wide view of the photography studio'}
         category={'Photography'}
         title={'Individual Shoot – Extended'}
@@ -296,7 +307,7 @@ import RentalCard from './RentalCard.astro';
       </RentalCard>
       <RentalCard
         type="photo"
-        image="/images/photo-package-3.jpg"
+        image="/images/group.jpg"
         alt={'Group on set in the studio'}
         category={'Photography'}
         title={'Group Shoot'}
