@@ -2046,11 +2046,6 @@ h3 {
   gap: 16px;
   text-align: center;
 }
-.ratecard-cta p {
-  margin: 0;
-  font-size: 14px;
-  color: var(--ink-soft);
-}
 .rental .more-body .kv + .note {
   margin-top: 10px;
 }
