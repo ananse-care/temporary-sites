@@ -230,13 +230,13 @@ import RentalCard from './RentalCard.astro';
         type="photo"
         image="/images/event-photography-selected.jpg"
         alt={'Guests networking at an event inside the studio'}
-        category={'Photography'}
+        category={'Photography'}S
         title={'Event Photography'}
         summary={
           'Professional event photography for corporate events, weddings, traditional ceremonies and birthday parties, with standard rates covering 2 hours of coverage. Extra hours subject to negotiation'
         }
         price={'From GHC 3,000'}
-        priceNote={'standard rate for 2 hours of coverage'}
+        priceNote={'Standard rate for 2 hours of coverage'}
         service={'Event Photography'}
         cta={'Book Coverage'}
       >
@@ -525,16 +525,16 @@ import RentalCard from './RentalCard.astro';
 
       <RentalCard
         type="venue"
-        image="/images/meeting-room.jpg"
-        alt={'Meeting room with table and teal chairs'}
+        image="/images/meeting-room-workspace.jpg"
+        alt={'Workspace with wooden desks, office chairs and laptops'}
         category={'Venue'}
         title={'Meeting Room Rental'}
         summary={
-          'Professional meeting space for up to 6 people with presentation screen, projector, and high-speed internet included.'
+          'Book a meeting room or flexible workspace for productive work sessions, client meetings and professional collaborations.'
         }
         price={'GHC 500 / hr'}
         priceNote={'half day 4 hrs: GHC 1,800 | full day 8 hrs: GHC 3,200'}
-        service={'Meeting Room Rental'}
+        service={'Meeting Room Rentals'}
         cta={'Book Room'}
       >
         <p>
@@ -582,24 +582,17 @@ import RentalCard from './RentalCard.astro';
 
       <RentalCard
         type="venue"
+        image="/images/wedding-package-couple.jpg"
+        alt={'Couple embracing in a studio portrait'}
         category={'Special Package'}
         title={'Wedding Package'}
         summary={
-          'Complete wedding coverage package including photography, videography, a second shooter, highlight video, and online gallery delivery.'
+          'Complete wedding coverage package including photography, videography, highlight video, and digital gallery delivery.'
         }
-        price={'GHC 9,500'}
-        priceNote={'all-inclusive package | 50% deposit to confirm'}
+        price={'Request quote'}
         service={'Wedding Package'}
-        cta={'Enquire Now'}
+        cta={'Request a Quote'}
       >
-        <div slot="media" class="rental-ico" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
-            <circle cx="9" cy="14" r="5" />
-            <circle cx="15" cy="14" r="5" />
-            <path d="m10 4 2 3 2-3" />
-          </svg>
-          <span>Wedding Package</span>
-        </div>
         <p>
           Our Wedding Package combines photography and videography into one comprehensive solution,
           providing full-day coverage of your celebration from start to finish. Designed for couples
@@ -632,8 +625,6 @@ import RentalCard from './RentalCard.astro';
             Photography, videography, second shooter, edited images, highlight video, and online
             gallery
           </dd>
-          <dt>Rate</dt>
-          <dd>GHC 9,500 (package price)</dd>
           <dt>Usage</dt>
           <dd>Personal use</dd>
           <dt>Booking terms</dt>
