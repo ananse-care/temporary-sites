@@ -181,7 +181,7 @@
         '\n\n' +
         v('message');
       window.location.href =
-        'mailto:fashionhub.gh@ananse.com?subject=' +
+        'mailto:studios.gh@ananse.com?subject=' +
         encodeURIComponent('Enquiry - Ananse Studios Accra') +
         '&body=' +
         encodeURIComponent(body);
