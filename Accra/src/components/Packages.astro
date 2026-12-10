@@ -2,13 +2,13 @@
 import RentalCard from './RentalCard.astro';
 ---
 
-<section class="section" id="packages">
+<section class="section" id="services">
   <div class="container">
     <div class="rentals-head reveal">
       <div>
-        <h2>Packages</h2>
+        <h2>Services</h2>
         <p>
-          Twelve ways to work with us: photography, videography, studio and podcast rentals, a
+          Ten ways to work with us: photography, videography, studio and podcast rentals, a
           meeting room and a wedding package. Open any card for the full details, inclusions and
           terms.
         </p>
@@ -36,7 +36,7 @@ import RentalCard from './RentalCard.astro';
         aria-controls="catalogue"
         data-filter="all"
       >
-        All Services (<span data-count="all">12</span>)
+        All Services (<span data-count="all">10</span>)
       </button>
       <button
         class="tab"
@@ -69,7 +69,7 @@ import RentalCard from './RentalCard.astro';
         tabindex="-1"
         data-filter="studio"
       >
-        Studio &amp; Podcast (<span data-count="studio">4</span>)
+        Studio &amp; Podcast (<span data-count="studio">2</span>)
       </button>
       <button
         class="tab"
@@ -84,24 +84,24 @@ import RentalCard from './RentalCard.astro';
       </button>
     </div>
     <p class="sr-only" aria-live="polite" id="catalogue-status">
-      Showing 12 services
+      Showing 10 services
     </p>
     <div class="rental-grid" id="catalogue" role="tabpanel" aria-label="Services">
       <RentalCard
         type="photo"
-        image="/images/studio-sign.jpg"
-        alt={'Studio set beneath the Ananse Studios Accra sign'}
+        image="/images/photo-shoot-sessions.jpg"
+        alt={'Black-and-white studio portrait of a man in a beret and round glasses'}
         category={'Photography'}
-        title={'Photography Session Packages'}
+        title={'Photo Shoot Sessions'}
         summary={
-          'Choose from 1-hour, 4-hour, or full-day studio photography sessions, with professional lighting, backdrops, photographer, and retouched images included.'
+          'Book your studio sessions for your portraits, family shoots, maternity, graduation shoots and lots more. We are also available for home service and events'
         }
         price={'Request quote'}
-        service={'Photography Session Packages'}
+        service={'Photo Shoot Sessions'}
         cta={'Request a Quote'}
       >
         <p>
-          Our Photography Session Packages are designed for individuals, brands, and creatives who
+          Our Photo Shoot Sessions are designed for individuals, brands, and creatives who
           need high-quality imagery in a professional studio environment. Whether you need a simple
           portrait session, a multi-look brand shoot, or a full-day campaign production, each
           package gives you access to a fully equipped studio, professional lighting, backdrops, and
@@ -160,16 +160,16 @@ import RentalCard from './RentalCard.astro';
 
       <RentalCard
         type="photo"
-        image="/images/Copy of Generated Image August 19, 2026 - 11_21AM_jpg_Cropped_3.jpg"
-        alt={'Studio set, Bag Product Shot'}
+        image="/images/product-photography-studio.jpg"
+        alt={'Photography studio set with a white seamless backdrop, softbox lights and a tripod'}
         category={'Photography'}
-        title={'Product Photography – E-commerce'}
+        title={'Product Photography'}
         summary={
-          'Clean, seamless-background product photography for online stores and digital catalogues. Studio setup, lighting, editing, and up to 10 SKUs included.'
+          'Clean, seamless-background product photography for online stores and digital catalogues. Studio setup, lighting, editing and 4 edited images per item included.'
         }
-        price={'GHC 1,500'}
-        priceNote={'flat rate, up to 10 SKUs | extra SKU: GHC 150/item'}
-        service={'Product Photography - E-commerce'}
+        price={'From GHC 1,500'}
+        priceNote={'Starter package: 5–25 items, 3-day delivery'}
+        service={'Product Photography '}
         cta={'Book Session'}
       >
         <p>
@@ -185,32 +185,39 @@ import RentalCard from './RentalCard.astro';
         <h4>You&rsquo;ll have access to</h4>
         <ul>
           <li>Professional studio lighting and seamless background setup</li>
-          <li>Product photography for up to 10 SKUs per session</li>
-          <li>Professional image editing, colour correction, and basic retouching</li>
+          <li>4 professionally edited images per item</li>
+          <li>Colour correction and basic retouching</li>
           <li>Images optimised for e-commerce and digital catalogue use</li>
         </ul>
+        <h4>E-commerce packages</h4>
+        <dl class="kv">
+          <dt>Starter &middot; 5&ndash;25 items</dt>
+          <dd>GHC 1,500 &ndash; 3-day delivery, additional items GHC 150 each</dd>
+          <dt>Growth &middot; 26&ndash;50 items</dt>
+          <dd>GHC 3,500 &ndash; 5-day delivery, additional items GHC 130 each</dd>
+          <dt>Scale &middot; 51&ndash;100 items</dt>
+          <dd>GHC 5,500 &ndash; 7-day delivery, additional items GHC 120 each</dd>
+        </dl>
+        <h4>Campaign photo shoots</h4>
+        <dl class="kv">
+          <dt>2 hrs &middot; 2 outfits</dt>
+          <dd>GHC 1,400 &ndash; 10 edited images, 5-day delivery</dd>
+          <dt>4 hrs &middot; 5 outfits</dt>
+          <dd>GHC 3,400 &ndash; 20 edited images, 10-day delivery</dd>
+          <dt>8 hrs &middot; 10 outfits</dt>
+          <dd>GHC 6,400 &ndash; 40 edited images, 15-day delivery</dd>
+        </dl>
+        <p class="note">For other brand product campaigns, please request a quote.</p>
         <h4>Key details</h4>
         <dl class="kv">
           <dt>Type</dt>
-          <dd>Product photography</dd>
+          <dd>E-commerce product and campaign photography</dd>
           <dt>Includes</dt>
           <dd>Studio setup, lighting, photography, editing</dd>
-          <dt>Capacity</dt>
-          <dd>Up to 10 SKUs (additional SKU fee applies: GHC 150/item)</dd>
           <dt>Location</dt>
           <dd>Ananse Studios Accra &ndash; A&amp;C Corner, Otele Avenue, JRJW+WP3, Accra, Ghana</dd>
           <dt>Usage</dt>
           <dd>Commercial use included</dd>
-        </dl>
-        <h4>Volume packages &ndash; enquire for pricing</h4>
-        <p class="note">Separate from the flat-rate session above, which covers up to 10 SKUs.</p>
-        <dl class="kv">
-          <dt>Starter</dt>
-          <dd>5 to 25 items &ndash; 4 images per product</dd>
-          <dt>Growth</dt>
-          <dd>26 to 50 items &ndash; 4 images per product</dd>
-          <dt>Scale</dt>
-          <dd>51 to 100 items &ndash; 4 images per product</dd>
         </dl>
         <h4>Also available on enquiry</h4>
         <ul>
@@ -223,42 +230,48 @@ import RentalCard from './RentalCard.astro';
         type="photo"
         image="/images/event-photography-selected.jpg"
         alt={'Guests networking at an event inside the studio'}
-        category={'Photography'}
-        title={'Event Photography – Corporate Half Day'}
+        category={'Photography'}S
+        title={'Event Photography'}
         summary={
-          'Professional event photography coverage for conferences, launches, networking events, and brand activations for up to 4 hours.'
+          'Professional event photography for corporate events, weddings, traditional ceremonies and birthday parties, with standard rates covering 2 hours of coverage. Extra hours subject to negotiation'
         }
-        price={'GHC 625 / hr'}
-        priceNote={'4-hr coverage: GHC 2,500'}
-        service={'Event Photography - Corporate Half Day'}
+        price={'From GHC 3,000'}
+        priceNote={'Standard rate for 2 hours of coverage'}
+        service={'Event Photography'}
         cta={'Book Coverage'}
       >
         <p>
-          Our Corporate Half Day Photography package is designed for conferences, product launches,
-          networking events, workshops, and brand activations requiring professional event coverage
-          over a four-hour period. Images are professionally edited and delivered ready for
-          marketing, press, internal communications, and promotional use.
+          Our event photography service covers conferences, product launches, networking events,
+          brand activations, weddings, traditional ceremonies and birthday parties. Images are
+          professionally edited and delivered ready for marketing, press, internal communications
+          and personal keepsakes.
         </p>
         <p>
-          Whether you're hosting a corporate event, industry gathering, or brand experience, our
-          photographer captures key moments, speakers, guests, and event highlights with a
+          Our photographer captures key moments, speakers, guests and highlights with a
           professional and consistent visual approach.
         </p>
+        <h4>Rates &middot; standard 2 hours</h4>
+        <dl class="kv">
+          <dt>Birthday party</dt>
+          <dd>GHC 3,000</dd>
+          <dt>Corporate event</dt>
+          <dd>GHC 3,500</dd>
+          <dt>Wedding &amp; traditional</dt>
+          <dd>GHC 6,500 (2 hours per day)</dd>
+        </dl>
+        <p class="note">Contact us for clarity on deliverables.</p>
         <h4>You&rsquo;ll have access to</h4>
         <ul>
-          <li>Dedicated event photographer for up to 4 hours</li>
+          <li>Dedicated event photographer</li>
           <li>Professional event coverage throughout the session</li>
           <li>Professionally edited final images</li>
-          <li>
-            Coverage suitable for conferences, launches, networking events, and brand activations
-          </li>
         </ul>
         <h4>Key details</h4>
         <dl class="kv">
           <dt>Type</dt>
           <dd>Event photography</dd>
           <dt>Duration</dt>
-          <dd>Up to 4 hours</dd>
+          <dd>2 hours standard; extra hours by arrangement</dd>
           <dt>Location</dt>
           <dd>Client's venue, Accra and surrounding areas</dd>
           <dt>Usage</dt>
@@ -267,31 +280,24 @@ import RentalCard from './RentalCard.astro';
         <h4>Other event photography &ndash; enquire for pricing</h4>
         <ul>
           <li>Pre-wedding / Engagement</li>
-          <li>Wedding &amp; Traditional Ceremony</li>
           <li>Religious Event</li>
-          <li>Birthday Party</li>
         </ul>
       </RentalCard>
 
       <RentalCard
         type="photo"
+        image="/images/outdoor-shoot-independence-arch.jpg"
+        alt={'Model in a striped outfit in front of the Black Star Gate, Accra'}
         category={'Photography'}
-        title={'Outdoor Shoot – Lifestyle'}
+        title={'Outdoor Shoot'}
         summary={
-          'On-location lifestyle photography for up to 2 hours. Ideal for personal branding, editorial content, and campaign shoots.'
+          'On-location lifestyle photography for up to 2 hours. Ideal for editorial content, campaign shoots, real estate and hospitality. Extra hours are negotiable'
         }
         price={'GHC 1,000 / hr'}
         priceNote={'2-hr shoot: GHC 2,000 | on-location surcharge applies'}
-        service={'Outdoor Shoot - Lifestyle'}
+        service={'Outdoor Shoot'}
         cta={'Book Shoot'}
       >
-        <div slot="media" class="rental-ico" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
-            <circle cx="17" cy="6" r="2.5" />
-            <path d="M2 20l7-10 5 6 3-3 5 7z" />
-          </svg>
-          <span>On Location</span>
-        </div>
         <p>
           Our Lifestyle Photography package takes the shoot beyond the studio and into real-world
           environments, creating imagery that feels natural, authentic, and engaging. Whether you're
@@ -327,13 +333,13 @@ import RentalCard from './RentalCard.astro';
         image="/images/videography full.png"
         alt={'Studio set, Camera setup'}
         category={'Videography'}
-        title={'Videography – Full Day'}
+        title={'Videography'}
         summary={
           'Full-day event videography coverage for up to 8 hours. Ideal for conferences, launches, exhibitions, and corporate events. Editing and post-production available separately.'
         }
         price={'GHC 750 / hr'}
         priceNote={'8-hr shoot day: GHC 6,000 | editing quoted separately'}
-        service={'Videography - Full Day'}
+        service={'Videography'}
         cta={'Book Shoot Day'}
       >
         <p>
@@ -372,16 +378,16 @@ import RentalCard from './RentalCard.astro';
 
       <RentalCard
         type="video"
-        image="/images/shot form reels.png"
-        alt={'Studio set, Camera setup'}
+        image="/images/short-form-content-market.jpg"
+        alt={'Model in an orange outfit reclining among stacks of African print fabric at a market stall'}
         category={'Videography'}
-        title={'Short-form Content (Reels / TikTok)'}
+        title={'Short-form Content (Social Media)'}
         summary={
-          'Professional vertical video sessions for Reels, TikTok and social media, with professionally captured footage ready for editing and publishing.'
+          'Edited 2-3 min videos best suited for social media platforms.'
         }
         price={'GHC 1,500'}
         priceNote={'flat rate per session'}
-        service={'Videography - Short-form Content (Reels / TikTok)'}
+        service={'Short-form Content (Social Media)'}
         cta={'Book Session'}
       >
         <p>
@@ -422,53 +428,67 @@ import RentalCard from './RentalCard.astro';
 
       <RentalCard
         type="studio"
-        image="/images/photography-studio-selected.jpg"
-        alt={'Reception with the illuminated Ananse Studios sign'}
+        image="/images/photo-studio-rental-setup.jpg"
+        alt={'Photo studio set with two Godox softboxes, a grey backdrop, a director\'s chair and a camera tripod'}
         category={'Studio Rental'}
-        title={'Photography Studio (Space Only) – Half Day'}
+        title={'Photo Studio Rental'}
         summary={
-          'Half-day studio rental (up to 5 hours) with lighting, softboxes, backdrops, and props included. Resident photographer available at additional cost.'
+          'Are you a photographer or a content creator, rent the photo studio and make magic. Minimum time frame: 1 hr.'
         }
-        price={'GHC 350 / hr'}
-        priceNote={'5-hr half day: GHC 1,800 | extra hr: GHC 500'}
-        service={'Photography Studio (Space Only) - Half Day Slot'}
+        price={'From GHC 200 / hr'}
+        priceNote={'with an Ananse photographer: from GHC 350 / hr'}
+        service={'Photo Studio Rental'}
         cta={'Book Space'}
       >
         <p>
-          Our Photography Studio is designed for photographers, fashion brands, designers, content
-          creators, and businesses looking for a professional shooting environment. The space is
-          available as a half-day rental (up to 5 hours) and comes fully equipped with lighting,
-          softboxes, backdrops, and props to support a wide range of creative productions.
+          Our photography studio is designed for photographers, fashion brands, designers, content
+          creators and businesses looking for a professional shooting environment. Book it by the
+          hour or for a full 8-hour day, on your own with our studio lights and softboxes, or with
+          an Ananse photographer and studio camera.
         </p>
         <p>
-          Ideal for fashion campaigns, editorials, portrait sessions, product photography, and
+          Ideal for fashion campaigns, editorials, portrait sessions, product photography and
           branded content creation.
         </p>
-        <h4>You&rsquo;ll have access to</h4>
-        <ul>
-          <li>Fully equipped studio for up to 5 hours</li>
-          <li>Professional lighting and softbox setup</li>
-          <li>Backdrops and studio props included</li>
-          <li>Flexible space suitable for photography and content creation</li>
-          <li>Optional resident photographer available at GHC 1,000/hour</li>
-        </ul>
         <h4>Rates</h4>
         <dl class="kv">
-          <dt>Hourly</dt>
-          <dd>GHC 350 / hr</dd>
-          <dt>5-hr half day</dt>
-          <dd>GHC 1,800</dd>
-          <dt>Extra hour</dt>
-          <dd>GHC 500</dd>
-          <dt>Resident photographer</dt>
-          <dd>GHC 1,000 / hr (optional)</dd>
+          <dt>Studio only</dt>
+          <dd>GHC 200 / hr &middot; GHC 1,600 for 8 hrs (studio lights and softboxes, no photographer)</dd>
+          <dt>With photographer</dt>
+          <dd>GHC 350 / hr &middot; GHC 2,800 for 8 hrs (Ananse photographer and studio camera)</dd>
         </dl>
+        <h4>Outside working hours</h4>
+        <dl class="kv">
+          <dt>Weekdays after 5 PM</dt>
+          <dd>Additional GHC 50 / hr</dd>
+          <dt>Weekends</dt>
+          <dd>Additional GHC 100 / hr</dd>
+          <dt>Weekends after 5 PM</dt>
+          <dd>Additional GHC 150 / hr</dd>
+        </dl>
+        <h4>Content creation packages</h4>
+        <dl class="kv">
+          <dt>1 hr &middot; GHC 400</dt>
+          <dd>
+            Studio access, 1 creative setup, studio lighting, 1 backdrop, self-shooting with basic
+            set-up assistance
+          </dd>
+          <dt>2 hrs &middot; GHC 600</dt>
+          <dd>
+            Studio access, 2 creative setups, studio lighting, 2 backdrops, content creation
+            assistance and 1 BTS reel
+          </dd>
+        </dl>
+        <p class="note">
+          Add-ons: extra hour GHC 100, videographer or photographer GHC 300 / hr, video editing GHC
+          200 per video. Sessions beyond 3 hours can be discussed.
+        </p>
         <h4>Key details</h4>
         <dl class="kv">
           <dt>Type</dt>
           <dd>Studio rental</dd>
-          <dt>Duration</dt>
-          <dd>Half-day slot (up to 5 hours)</dd>
+          <dt>Minimum booking</dt>
+          <dd>1 hour</dd>
           <dt>Location</dt>
           <dd>Ananse Studios Accra &ndash; A&amp;C Corner, Otele Avenue, JRJW+WP3, Accra, Ghana</dd>
           <dt>Suitable for</dt>
@@ -480,139 +500,41 @@ import RentalCard from './RentalCard.astro';
 
       <RentalCard
         type="studio"
-        image="/images/podcast-studio-selected.jpg"
-        alt={'Podcast studio table with blue chairs'}
-        category={'Podcast Rental'}
-        title={'Podcast Studio Rental – Drop-In (1 hr)'}
+        image="/images/podcast-studio-room.jpg"
+        alt={'Studio room with a wooden table and teal velvet chairs'}
+        category={'Podcast Studio'}
+        title={'Podcast Studio'}
         summary={
-          'Podcast Studio – Audio. Professional studio with host chairs and full audio system for podcasts.'
+          'Professional studio set up for audio and video sessions for up to 4 persons. Available for rent or full episode shoot and edits.'
         }
-        price={'GHC 400 / hr'}
-        service={'Podcast Studio Rental - Drop-In (1 hr)'}
-        cta={'Book Studio'}
+        price={'Request quote'}
+        service={'Podcast Studio'}
+        cta={'Request a Quote'}
       >
         <dl class="kv">
           <dt>Type</dt>
-          <dd>Podcast studio rental (audio)</dd>
-          <dt>Duration</dt>
-          <dd>Drop-in, 1 hour</dd>
+          <dd>Podcast studio rental or full episode shoot and edit (audio &amp; video)</dd>
+          <dt>Capacity</dt>
+          <dd>Up to 4 people</dd>
           <dt>Includes</dt>
           <dd>Host chairs and full audio system</dd>
           <dt>Location</dt>
           <dd>Ananse Studios Accra &ndash; A&amp;C Corner, Otele Avenue, JRJW+WP3, Accra, Ghana</dd>
         </dl>
-        <p class="note">Add video with the Video Recording Add-on below.</p>
-      </RentalCard>
-
-      <RentalCard
-        type="studio"
-        image="/images/Copy of IMG_3778.jpg"
-        alt={'Podcast studio set up for a recorded conversation'}
-        category={'Podcast Add-on'}
-        title={'Podcast Studio – Video Recording Add-on (1 camera)'}
-        summary={
-          'Add professional video recording to your podcast session with a dedicated camera setup. Ideal for interviews, branded content, and social media clips.'
-        }
-        price={'GHC 450 / hr'}
-        priceNote={'add-on to studio rental | extra camera angle: GHC 80/hr'}
-        service={'Podcast Studio - Video Recording Add-on (1 camera)'}
-        cta={'Add to Booking'}
-      >
-        <p>
-          Enhance your podcast recording with professional video capture. This add-on allows you to
-          record high-quality video alongside your podcast session, making it ideal for interviews,
-          branded content, YouTube episodes, social media clips, and promotional content.
-        </p>
-        <p>
-          Designed as an add-on to podcast studio rentals, the package includes a dedicated camera
-          setup to professionally capture your recording session.
-        </p>
-        <h4>You&rsquo;ll have access to</h4>
-        <ul>
-          <li>1 professional camera for video recording</li>
-          <li>Video capture alongside your podcast session</li>
-          <li>Suitable for interviews, conversations, and branded content</li>
-          <li>Professional studio environment with audio and video integration</li>
-          <li>Additional camera angles available on request</li>
-        </ul>
-        <h4>Key details</h4>
-        <dl class="kv">
-          <dt>Type</dt>
-          <dd>Podcast studio add-on</dd>
-          <dt>Includes</dt>
-          <dd>1 camera setup</dd>
-          <dt>Additional camera angle</dt>
-          <dd>GHC 80/hour</dd>
-          <dt>Location</dt>
-          <dd>Ananse Studios Accra &ndash; A&amp;C Corner, Otele Avenue, JRJW+WP3, Accra, Ghana</dd>
-          <dt>Usage</dt>
-          <dd>Personal or commercial</dd>
-        </dl>
-      </RentalCard>
-
-      <RentalCard
-        type="studio"
-        image="/images/Copy of IMG_3858.jpg"
-        alt={'Podcast studio prepared for a full production episode'}
-        category={'Podcast Production'}
-        title={'Podcast Full Production – Episode (1–2 hrs)'}
-        summary={
-          'Managed podcast recording with professional audio, video capture and a dedicated operator. Raw audio and video files delivered for post-production.'
-        }
-        price={'GHC 750 / hr'}
-        priceNote={'1–2 hr episode: GHC 1,500'}
-        service={'Podcast Full Production - Episode (1-2 hrs)'}
-        cta={'Book Episode'}
-      >
-        <p>
-          Our Full Production package provides a complete podcast recording solution, combining
-          professional audio capture, video recording, and production support in a single service.
-          Designed for creators, brands, businesses, and organisations, without the need to manage
-          technical setup or recording logistics yourself.
-        </p>
-        <p>
-          Whether you're producing a one-off interview, branded content, or an ongoing podcast
-          series, our team manages the recording process from start to finish and delivers the raw
-          files for post-production.
-        </p>
-        <h4>You&rsquo;ll have access to</h4>
-        <ul>
-          <li>Complete audio and video podcast production</li>
-          <li>4 professional microphones for multi-speaker recordings</li>
-          <li>1 camera setup for video capture</li>
-          <li>Dedicated operator to manage the recording session</li>
-          <li>Professional studio environment for interviews, discussions, and branded content</li>
-          <li>Raw file delivery for editing and post-production</li>
-        </ul>
-        <h4>Key details</h4>
-        <dl class="kv">
-          <dt>Type</dt>
-          <dd>Podcast production</dd>
-          <dt>Episode length</dt>
-          <dd>1&ndash;2 hours</dd>
-          <dt>Includes</dt>
-          <dd>4 microphones, 1 camera, dedicated operator</dd>
-          <dt>Deliverables</dt>
-          <dd>Raw audio and video files</dd>
-          <dt>Location</dt>
-          <dd>Ananse Studios Accra &ndash; A&amp;C Corner, Otele Avenue, JRJW+WP3, Accra, Ghana</dd>
-          <dt>Usage</dt>
-          <dd>Personal or commercial</dd>
-        </dl>
       </RentalCard>
 
       <RentalCard
         type="venue"
-        image="/images/meeting-room.jpg"
-        alt={'Meeting room with table and teal chairs'}
+        image="/images/meeting-room-workspace.jpg"
+        alt={'Workspace with wooden desks, office chairs and laptops'}
         category={'Venue'}
         title={'Meeting Room Rental'}
         summary={
-          'Professional meeting space for up to 6 people with presentation screen, projector, and high-speed internet included.'
+          'Book a meeting room or flexible workspace for productive work sessions, client meetings and professional collaborations.'
         }
         price={'GHC 500 / hr'}
         priceNote={'half day 4 hrs: GHC 1,800 | full day 8 hrs: GHC 3,200'}
-        service={'Meeting Room Rental'}
+        service={'Meeting Room Rentals'}
         cta={'Book Room'}
       >
         <p>
@@ -660,24 +582,17 @@ import RentalCard from './RentalCard.astro';
 
       <RentalCard
         type="venue"
+        image="/images/wedding-package-couple.jpg"
+        alt={'Couple embracing in a studio portrait'}
         category={'Special Package'}
         title={'Wedding Package'}
         summary={
-          'Complete wedding coverage package including photography, videography, a second shooter, highlight video, and online gallery delivery.'
+          'Complete wedding coverage package including photography, videography, highlight video, and digital gallery delivery.'
         }
-        price={'GHC 9,500'}
-        priceNote={'all-inclusive package | 50% deposit to confirm'}
+        price={'Request quote'}
         service={'Wedding Package'}
-        cta={'Enquire Now'}
+        cta={'Request a Quote'}
       >
-        <div slot="media" class="rental-ico" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
-            <circle cx="9" cy="14" r="5" />
-            <circle cx="15" cy="14" r="5" />
-            <path d="m10 4 2 3 2-3" />
-          </svg>
-          <span>Wedding Package</span>
-        </div>
         <p>
           Our Wedding Package combines photography and videography into one comprehensive solution,
           providing full-day coverage of your celebration from start to finish. Designed for couples
@@ -710,8 +625,6 @@ import RentalCard from './RentalCard.astro';
             Photography, videography, second shooter, edited images, highlight video, and online
             gallery
           </dd>
-          <dt>Rate</dt>
-          <dd>GHC 9,500 (package price)</dd>
           <dt>Usage</dt>
           <dd>Personal use</dd>
           <dt>Booking terms</dt>
@@ -720,6 +633,19 @@ import RentalCard from './RentalCard.astro';
           <dd>Package components cannot be booked separately at package pricing.</dd>
         </dl>
       </RentalCard>
+    </div>
+    <div class="ratecard-cta reveal">
+      <a
+        class="btn"
+        href="https://drive.google.com/file/d/1reZzx38w55aN3r07JSNGEMhh7le44-v9/view?usp=sharing"
+        target="_blank"
+        rel="noopener"
+      >
+        View Full Rate Card
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M7 17 17 7M9 7h8v8" />
+        </svg>
+      </a>
     </div>
   </div>
 </section>

@@ -1,0 +1,1 @@
+# Temporary Sites for Ananse Studios Accra and Johannesburg
