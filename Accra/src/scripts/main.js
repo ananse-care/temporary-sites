@@ -185,6 +185,34 @@
         encodeURIComponent('Enquiry - Ananse Studios Accra') +
         '&body=' +
         encodeURIComponent(body);
+      var status = document.getElementById('form-status');
+      if (status) {
+        status.textContent =
+          'Your email app should open with your inquiry ready to send. If it doesn\u2019t, email us at ';
+        var mail = document.createElement('a');
+        mail.href = 'mailto:studios.gh@ananse.com';
+        mail.textContent = 'studios.gh@ananse.com';
+        status.appendChild(mail);
+        status.appendChild(document.createTextNode('.'));
+      }
+    });
+  }
+
+  var toTop = document.querySelector('.to-top');
+  var toTopFrom = document.getElementById('services');
+  if (toTop && toTopFrom) {
+    var updateToTop = function () {
+      var start = toTopFrom.getBoundingClientRect().top + window.scrollY - window.innerHeight / 2;
+      toTop.classList.toggle('show', window.scrollY > start);
+    };
+    window.addEventListener('scroll', updateToTop, { passive: true });
+    window.addEventListener('resize', updateToTop);
+    updateToTop();
+    toTop.addEventListener('click', function (e) {
+      e.preventDefault();
+      window.scrollTo({ top: 0 });
+      var logo = document.querySelector('.site-header .logo');
+      if (logo) logo.focus({ preventScroll: true });
     });
   }
 
