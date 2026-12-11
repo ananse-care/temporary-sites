@@ -1,3 +1,60 @@
+---
+import type { ImageMetadata } from 'astro';
+import { Image } from 'astro:assets';
+
+// Every image in src/assets/gallery/ is shown. Add or remove files there; no code changes needed.
+const files = import.meta.glob<{ default: ImageMetadata }>(
+  '/src/assets/gallery/*.{jpg,jpeg,png,webp,avif,JPG,JPEG,PNG}',
+  { eager: true },
+);
+
+/** How many photos show before "View all" */
+const INITIAL = 6;
+
+/** File names to show first, in this order. Everything else follows A–Z. */
+const ORDER = [
+  'entrance-ananse.jpg',
+  'photography-studio-2.jpg',
+  'machinery-5.jpg',
+  'board-room-2.jpg',
+  'showroom-and-retail.jpg',
+  'events-and-reception-area.jpg',
+];
+
+/** Alt text for files whose name doesn't describe them well. */
+const ALTS: Record<string, string> = {
+  'entrance-ananse.jpg': 'Hub entrance',
+  'jhb-big-picture.jpg': 'Johannesburg hub overview',
+};
+
+// "01-photography-studio-2.jpg" -> "Photography studio"
+const altFromName = (file: string) => {
+  const words = file
+    .replace(/\.[^.]+$/, '')
+    .replace(/^\d+[-_]/, '')
+    .replace(/[-_]\d+$/, '')
+    .replace(/[-_]+/g, ' ')
+    .trim();
+  return words.charAt(0).toUpperCase() + words.slice(1);
+};
+
+const rank = (file: string) => {
+  const i = ORDER.indexOf(file);
+  return i === -1 ? Infinity : i;
+};
+
+const photos = Object.entries(files)
+  .map(([path, mod]) => {
+    const file = path.split('/').pop()!;
+    return { file, src: mod.default, alt: ALTS[file] ?? altFromName(file) };
+  })
+  .sort(
+    (a, b) =>
+      rank(a.file) - rank(b.file) ||
+      a.file.localeCompare(b.file, undefined, { numeric: true }),
+  );
+---
+
 <section class="section" id="gallery-section">
   <div class="container">
     <div class="section-head reveal">
@@ -5,85 +62,28 @@
       <p>Explore Ananse Studios Johannesburg</p>
     </div>
     <div class="gallery reveal" id="gallery">
-      <button type="button">
-        <img src="/images/entrance-ananse.jpg" alt="Hub entrance" loading="lazy" />
-      </button>
-      <button type="button">
-        <img src="/images/photography-studio-2.jpg" alt="Photography studio" loading="lazy" />
-      </button>
-      <button type="button">
-        <img src="/images/machinery-5.jpg" alt="Industrial machinery" loading="lazy" />
-      </button>
-      <button type="button">
-        <img src="/images/board-room-2.jpg" alt="Board room" loading="lazy" />
-      </button>
-      <button type="button">
-        <img src="/images/showroom-and-retail.jpg" alt="Showroom and retail area" loading="lazy" />
-      </button>
-      <button type="button">
-        <img
-          src="/images/events-and-reception-area.jpg"
-          alt="Events and reception area"
-          loading="lazy"
-        />
-      </button>
-      <button type="button" class="extra">
-        <img src="/images/jhb-big-picture.jpg" alt="Johannesburg hub overview" loading="lazy" />
-      </button>
-      <button type="button" class="extra">
-        <img src="/images/studio-update-1.jpg" alt="Photography studio lighting" loading="lazy" />
-      </button>
-      <button type="button" class="extra">
-        <img src="/images/studio-update-2.jpg" alt="Photography studio space" loading="lazy" />
-      </button>
-      <button type="button" class="extra">
-        <img src="/images/machine-rental-1.jpg" alt="Machine workroom" loading="lazy" />
-      </button>
-      <button type="button" class="extra">
-        <img src="/images/print-service-1.jpg" alt="DTG and DTF print room" loading="lazy" />
-      </button>
-      <button type="button" class="extra">
-        <img src="/images/print-service-2.jpg" alt="Sublimation heat press" loading="lazy" />
-      </button>
-      <button type="button" class="extra">
-        <img src="/images/photography-studio-3.jpg" alt="Photography studio set" loading="lazy" />
-      </button>
-      <button type="button" class="extra">
-        <img
-          src="/images/photography-studio-4.jpg"
-          alt="Photography studio lighting"
-          loading="lazy"
-        />
-      </button>
-      <button type="button" class="extra">
-        <img src="/images/machinery-1.jpg" alt="Machinery floor" loading="lazy" />
-      </button>
-      <button type="button" class="extra">
-        <img src="/images/machinery-6.jpg" alt="Production machinery" loading="lazy" />
-      </button>
-      <button type="button" class="extra">
-        <img src="/images/photography-studio-6.jpg" alt="Studio set" loading="lazy" />
-      </button>
-      <button type="button" class="extra">
-        <img src="/images/board-room-1.jpg" alt="Board room meeting space" loading="lazy" />
-      </button>
-      <button type="button" class="extra">
-        <img src="/images/photography-studio-7.jpg" alt="Studio backdrop" loading="lazy" />
-      </button>
-      <button type="button" class="extra">
-        <img src="/images/showroom-and-retail-2.jpg" alt="Showroom and retail" loading="lazy" />
-      </button>
+      {
+        photos.map((photo, i) => (
+          <button type="button" class={i >= INITIAL ? 'extra' : undefined} data-full={photo.src.src}>
+            <Image src={photo.src} alt={photo.alt} width={600} loading="lazy" />
+          </button>
+        ))
+      }
     </div>
-    <div class="gallery-more">
-      <button
-        class="btn"
-        type="button"
-        id="gallery-more"
-        aria-expanded="false"
-        aria-controls="gallery"
-      >
-        View all 20 photos
-      </button>
-    </div>
+    {
+      photos.length > INITIAL && (
+        <div class="gallery-more">
+          <button
+            class="btn"
+            type="button"
+            id="gallery-more"
+            aria-expanded="false"
+            aria-controls="gallery"
+          >
+            View all {photos.length} photos
+          </button>
+        </div>
+      )
+    }
   </div>
 </section>

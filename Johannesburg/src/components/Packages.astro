@@ -6,12 +6,8 @@ import RentalCard from './RentalCard.astro';
   <div class="container">
     <div class="rentals-head reveal">
       <div>
-        <h2>Packages</h2>
-        <p>
-          Thirteen ways to work with us: studio and podcast rentals, branding and printing,
-          photography packages, showroom access, small-run manufacturing and machine rentals. Open
-          any card for the full details. All pricing on request.
-        </p>
+        <h2>Services</h2>
+        <p></p>
       </div>
       <a class="text-link" href="#gallery-section">
         View Full Gallery{' '}
@@ -368,15 +364,14 @@ import RentalCard from './RentalCard.astro';
       <RentalCard
         id="small-runs"
         type="manufacturing"
-        image="/images/machinery-4.jpg"
+        image="/images/fashion-production.jpg"
         alt={'Production on industrial machines'}
         category={'Small Runs Contract Manufacturing'}
-        title={'Small-Batch Manufacturing'}
+        title={'Fashion Production'}
         summary={
-          'End-to-end small-batch fashion manufacturing, from sampling to finished production. Minimum 20 pieces per style.'
+          'End-to-end small-batch fashion manufacturing, from sampling to finished production.'
         }
         price={'Pricing on request'}
-        priceNote={'Minimum 20 pieces per style'}
         service={'Small-Batch Manufacturing'}
         cta={'Enquire'}
       >
@@ -425,8 +420,23 @@ import RentalCard from './RentalCard.astro';
         <li>Food Photography / Lifestyle &ndash; Full Day</li>
         <li>Interior / Real Estate Photography &ndash; Full Day</li>
       </ul>
-      <a class="btn btn-sm" href="#contact" data-service="Additional Photography Services">
-        Enquire About These Services
+      <a
+        class="btn btn-sm"
+        href="/docs/ananse-jhb-rate-card.pdf"
+        target="_blank"
+        rel="noopener"
+      >
+        View Rate Card{' '}
+        <svg
+          width="14"
+          height="14"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+        >
+          <path d="M5 12h14M13 6l6 6-6 6" />
+        </svg>
       </a>
     </div>
   </div>
