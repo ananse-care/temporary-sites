@@ -1,5 +1,8 @@
 // Ananse Studios Johannesburg - progressive enhancements (classic script, works from file://)
 (function () {
+  var STUDIO_EMAIL = 'studios.za@ananse.com';
+  var STUDIO_SUBJECT = 'Enquiry - Ananse Studios Johannesburg';
+
   var toggle = document.querySelector('.menu-toggle');
   var nav = document.getElementById('site-nav');
   if (toggle && nav) {
@@ -181,7 +184,8 @@
   });
 
   var form = document.getElementById('contact-form');
-  if (form) {
+  var status = document.getElementById('form-status');
+  if (form && status) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       if (!form.reportValidity()) return;
@@ -196,23 +200,89 @@
         (v('phone') ? '\nPhone / WhatsApp: ' + v('phone') : '') +
         '\n\n' +
         v('message');
-      window.location.href =
-        'mailto:studios.za@ananse.com?subject=' +
-        encodeURIComponent('Enquiry - Ananse Studios Johannesburg') +
-        '&body=' +
-        encodeURIComponent(body);
-      var status = document.getElementById('form-status');
-      if (status) {
-        status.textContent =
-          'Your email app should open with your inquiry ready to send. If it doesn\u2019t, email us at ';
-        var mail = document.createElement('a');
-        mail.href = 'mailto:studios.za@ananse.com';
-        mail.textContent = 'studios.za@ananse.com';
-        status.appendChild(mail);
-        status.appendChild(document.createTextNode('.'));
-      }
+      var to = encodeURIComponent(STUDIO_EMAIL);
+      var su = encodeURIComponent(STUDIO_SUBJECT);
+      var bd = encodeURIComponent(body);
+      var options = [
+        ['Gmail', 'https://mail.google.com/mail/?view=cm&fs=1&to=' + to + '&su=' + su + '&body=' + bd],
+        ['Outlook', 'https://outlook.live.com/mail/0/deeplink/compose?to=' + to + '&subject=' + su + '&body=' + bd],
+        ['Email app', 'mailto:' + STUDIO_EMAIL + '?subject=' + su + '&body=' + bd],
+      ];
+      status.textContent = '';
+      var p = document.createElement('p');
+      p.textContent = 'Your inquiry is ready. Choose how to send it:';
+      status.appendChild(p);
+      var row = document.createElement('div');
+      row.className = 'send-options';
+      options.forEach(function (o) {
+        var a = document.createElement('a');
+        a.className = 'btn btn-sm btn-outline';
+        a.href = o[1];
+        a.textContent = o[0];
+        if (o[1].indexOf('https:') === 0) {
+          a.target = '_blank';
+          a.rel = 'noopener';
+        }
+        row.appendChild(a);
+      });
+      var copy = document.createElement('button');
+      copy.type = 'button';
+      copy.className = 'btn btn-sm btn-outline';
+      copy.textContent = 'Copy message';
+      copy.addEventListener('click', function () {
+        copyText('To: ' + STUDIO_EMAIL + '\nSubject: ' + STUDIO_SUBJECT + '\n\n' + body, function (ok) {
+          copy.textContent = ok ? 'Copied!' : 'Copy failed';
+        });
+      });
+      row.appendChild(copy);
+      status.appendChild(row);
+      var note = document.createElement('p');
+      note.textContent = 'Or email us directly at ' + STUDIO_EMAIL + '.';
+      status.appendChild(note);
+      row.firstChild.focus();
     });
   }
+
+  function copyText(text, done) {
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(
+        function () {
+          done(true);
+        },
+        function () {
+          done(false);
+        }
+      );
+      return;
+    }
+    var t = document.createElement('textarea');
+    t.value = text;
+    t.setAttribute('readonly', '');
+    t.style.position = 'fixed';
+    t.style.opacity = '0';
+    document.body.appendChild(t);
+    t.select();
+    var ok = false;
+    try {
+      ok = document.execCommand('copy');
+    } catch (err) {}
+    document.body.removeChild(t);
+    done(ok);
+  }
+
+  // Plain email links: still try the email app, and copy the address for visitors without one.
+  document.querySelectorAll('a[href^="mailto:"]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      copyText(STUDIO_EMAIL, function (ok) {
+        if (!ok) return;
+        a.classList.add('copied');
+        clearTimeout(a._copiedTimer);
+        a._copiedTimer = setTimeout(function () {
+          a.classList.remove('copied');
+        }, 2200);
+      });
+    });
+  });
 
   var toTop = document.querySelector('.to-top');
   var toTopFrom = document.getElementById('offerings');

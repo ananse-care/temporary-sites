@@ -1480,6 +1480,49 @@ h3 {
   transform: none;
 }
 
+/* ---- Inquiry send options ---- */
+.form-status p {
+  margin: 0 0 10px;
+}
+.form-status p:last-child {
+  margin: 10px 0 0;
+}
+.send-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.btn-outline {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--ink);
+}
+.btn-outline:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+a[href^='mailto:'] {
+  position: relative;
+}
+a[href^='mailto:'].copied::after {
+  content: 'Email address copied';
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 6px);
+  transform: translateX(-50%);
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: var(--ink);
+  color: #fff;
+  font: 500 11px var(--body);
+  white-space: nowrap;
+  pointer-events: none;
+}
+.footer a[href^='mailto:'].copied::after {
+  background: #fff;
+  color: var(--ink);
+}
+
 /* ---- Back to top ---- */
 .to-top {
   position: fixed;
